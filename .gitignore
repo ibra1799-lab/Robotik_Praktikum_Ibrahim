@@ -1,0 +1,7 @@
+﻿**/.pio/
+**/.venv/
+**/venv/
+**/__pycache__/
+*.pyc
+**/wifi_secrets.h
+**/managed_components/
